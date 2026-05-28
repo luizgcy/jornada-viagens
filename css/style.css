@@ -1,6 +1,29 @@
-/* CSS RESET */
-body, img, h1, p, fieldset, legend, label, input, select, textarea, button {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+:root {
+  --background-primary-color: #ffffff;
+  --background-secondary-color: #ffffff;
+  --background-tertiary-color: #0000;
+
+  --button-primary-color: #8f0101;
+  --button-primary-color: #b81515;
+
+  --text-primary-color: #222222;
+  --text-secondary-color: #ffffff;
 }
+
+/* CSS RESET */
+body,
+img,
+h1,
+p,
+fieldset,
+legend,
+label,
+input,
+select,
+textarea,
+button {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
