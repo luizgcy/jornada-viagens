@@ -42,3 +42,7 @@ h1 {
   font-weight: var(--tittle-weight);
   color: var(--primary-color);
 }
+
+body {
+  font-family: "Montserrat";
+}
